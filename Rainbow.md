@@ -10,12 +10,12 @@ Some notes:
 
 There are four level controls which are applied to an channel
 
-* The global physical level control
+* The global level control
 * The per-channel slider
-* Polyphonic channel 1 on the Level CV which is a global level control
-* Polyphonic channel N+1 on the Level CV which is a level control for channel N
+* Polyphonic channel 1 on the Level CV. This is applied to all channels.
+* Polyphonic channel N+1 on the Level CV. This is applied to channel N.
 
-All these are multiplicative (not offsets), so 0V or 0 will mute that channel
+All these are multiplicative (not offsets), so 0V or 0 will mute that channel, or all channels if applied globally.
 
 ## The Q controls
 
@@ -27,7 +27,7 @@ There are two ways to control the Q value for each channel:
 The global Q value is determined by the sum of the global Q control plus the value on polyphonic channel 1 on the Q CV
 The per-channel Q value is the sum of the per-channel Q control plus the value on polyphonic channel N on the Q CV
 
-An active Channel Q Override switch selects per-channel Q value. When it is off, the global Q value is used for than channel.
+An active **Channel Q Override** switch selects the per-channel Q value. When it is off, the global Q value is used for than channel.
 
 Note that this is different from how the level are calculated!
 
