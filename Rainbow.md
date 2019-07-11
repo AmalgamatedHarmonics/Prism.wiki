@@ -6,6 +6,16 @@ Rainbow follows the function of original module as closely as possible, so the o
 
 # Some notes
 
+## From hardware to software
+
+SMR is a very tactile module, with combinations of button-pressed used to access features or entering different modes. Where possible all features are accessible through dedicated controls.
+
+## The LED Ring
+
+The outer LED ring is the filter tuning, the inner ring represents the scale which a filter is currently using.
+
+Clicking on a LED in the outer ring activates frequency blocking for that note within the scale, turning the LED border red.
+
 ## The Level controls
 
 There are four level controls which are applied to an channel
