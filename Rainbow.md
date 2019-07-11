@@ -41,6 +41,8 @@ Below the sliders there are thee LEDs.
 * The bottom-left LED represents the current level of the channel as determined by the level controls described above. 
 * The bottom-right LED represents the output of the channel. As the colour gets whiter (desaturated) the closer the channel gets to clipping.
 
+The colour of the bottom LEDs matches the colour of the channel in the outer ring (filter tuning)
+
 
 
 
