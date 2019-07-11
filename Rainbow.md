@@ -10,11 +10,13 @@ Rainbow follows the function of original module as closely as possible, so the o
 
 SMR is a very tactile module, with combinations of button-pressed used to access features or entering different modes. Where possible all features are accessible through dedicated controls.
 
-## The LED Ring
+## Inputs
 
-The outer LED ring is the filter tuning, the inner ring represents the scale which a filter is currently using.
+If no input is provided, the odd and even inputs are normalled to noise, the type of which is selectable from a switch (pink/brown/white).
 
-Clicking on a LED in the outer ring activates frequency blocking for that note within the scale, turning the LED border red.
+The EVEN input is normalled to the ODD input, so all channels in the filter bank can driven by just the ODD input.
+
+A pair of input attenuators are provided to help manage levels within the module. Each input has a LED to indicate clipping.
 
 ## The Level controls
 
@@ -42,6 +44,12 @@ An active **Channel Q Override** switch selects the per-channel Q value. When it
 Note 1: This is different from how the level are calculated!
 
 Note 2: This is somewhat similar to the Q-Lock feature of the original hardware, but with dedicated controls and an additional CV control per channel.
+
+## The LED Ring
+
+The outer LED ring is the filter tuning, the inner ring represents the scale which a filter is currently using.
+
+Clicking on a LED in the outer ring activates frequency blocking for that note within the scale, turning the LED border red.
 
 ## The Channel LED clusters
 
