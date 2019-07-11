@@ -18,6 +18,12 @@ The EVEN input is normalled to the ODD input, so all channels in the filter bank
 
 A pair of input attenuators are provided to help manage levels within the module. Each input has a LED to indicate clipping.
 
+## Outputs
+
+If the RIGHT output is not connected, the output of all channels is sent through the LEFT output.
+
+If both LEFT and RIGHT are connected, the ODD channels are sent through the LEFT output and the EVEN channels through the RIGHT(yes, the faceplate will probably be changed back to the SMR standard name for the outputs)
+
 ## The Level controls
 
 There are four level controls which are applied to an channel
