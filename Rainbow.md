@@ -31,6 +31,14 @@ An active **Channel Q Override** switch selects the per-channel Q value. When it
 
 Note that this is different from how the level are calculated!
 
+## The Channel LED clusters
+
+Above the sliders, there is a single LED. When it is green, that channel is (probably) not clipping. When it is red that channel is (probably) clipping.
+
+Below the sliders there are thee LEDs.
+
+The top LED represents the V/OCT value compared to 0V/C4. Red is below C4, blue is above C4 and gets brighter the further away from middle-C. The bottom-left LED represents the current level of the channel as determined by the level controls described above. The bottom-right LED represents the output level of the channel. As the colour gets whiter (more desaturated) the closer the channel gets to clipping.
+
 
 
 
