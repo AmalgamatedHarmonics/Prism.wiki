@@ -33,8 +33,6 @@ Note 1: This is different from how the level are calculated!
 
 Note 2: This is somewhat similar to the Q-Lock feature of the original hardware, but with dedicated controls and an additional CV control per channel.
 
-
-
 ## The Channel LED clusters
 
 Above the sliders, there is a single LED. When it is green, that channel is (probably) not clipping. When it is red that channel is (probably) clipping.
@@ -47,7 +45,19 @@ Below the sliders there are thee LEDs.
 
 The colour of the bottom LEDs matches the colour of the channel in the outer ring (filter tuning)
 
+## The Compressor
 
+There is a compressor in the original SMR codebase which is not hooked up to anything. It is hooked up in Rainbow in order to tackle the clipping beast; to be honest it currently does not have much of an effect. It will either be remove entirely or replaced with something which works. It might be some use to someone, YMMV.
+
+## Filter types
+
+As in the v5 firmware, there are several selectable filter types available
+
+* MaxQ/One-Pass (1-P)
+* MaxQ/Two-Pass (2-P)
+* BpRe 
+
+Rainbow has an internal buffer which must get reset when switching between MaxQ and BpRe filters. This is cause a nasty noise so, well, you have been warned.
 
 
 
