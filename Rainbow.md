@@ -37,8 +37,8 @@ Above the sliders, there is a single LED. When it is green, that channel is (pro
 
 Below the sliders there are thee LEDs.
 
-* The top LED represents the V/OCT value compared to 0V/C4. Red is below C4, blue is above C4 and gets brighter the further away from middle-C. *
-The bottom-left LED represents the current level of the channel as determined by the level controls described above. *The bottom-right LED represents the output of the channel. As the colour gets whiter (desaturated) the closer the channel gets to clipping.
+* The top LED represents the V/OCT value compared to 0V/C4. Red is below C4, blue is above C4 and gets brighter the further away from middle-C. 
+* The bottom-left LED represents the current level of the channel as determined by the level controls described above. * The bottom-right LED represents the output of the channel. As the colour gets whiter (desaturated) the closer the channel gets to clipping.
 
 
 
