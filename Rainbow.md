@@ -45,7 +45,7 @@ There are two ways to control the Q value for each channel:
 The global Q value is determined by the sum of the global Q control plus the value on polyphonic channel 1 on the Q CV
 The per-channel Q value is the sum of the per-channel Q control plus the value on polyphonic channel N on the Q CV
 
-An active **Channel Q Override** switch selects the per-channel Q value. When it is off, the global Q value is used for than channel. 
+Note: The **Channel Q Override** toggles between the global and per-channel Q value for a channel. When it is off, the global Q value is used for than channel. 
 
 Note 1: This is different from how the level are calculated!
 
