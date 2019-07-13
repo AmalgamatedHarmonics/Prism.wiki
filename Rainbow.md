@@ -81,7 +81,9 @@ As in the v5 firmware, there are several selectable filter types available
 * MaxQ/Two-Pass (2-P)
 * BpRe 
 
-Rainbow has an internal buffer which must get reset when switching between MaxQ and BpRe filters. This is cause a nasty noise so, well, you have been warned.
+## Bank switching
+
+There are 20 user selectable tunings available. When changing the bank, the new bank is not active until the 'go' button to the right is pressed. The name of the bank will have an asterisk to the right to indicate that it is not yet active.
 
 
 
