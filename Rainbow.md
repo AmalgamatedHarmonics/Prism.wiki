@@ -82,36 +82,22 @@ Reminder: The **Global/Channel Q SELECT** toggles between the global and per-cha
 * The PRE/POST control adjusts whether the envelope is output before the LEVEL control is applied, or afterwards
 * The bottom right LED in the LED cluster shows the overall channel output level.
 
-## Getting started: Channel selection and locking
+# Getting started: Channel selection and locking
 
-* The 1/135 and 6/246 switches control if
+* A channel can be locked by the LOCK button above the slider, or through the LOCK CV input
+* If a channel is locked, the NUDGE and FREQ controls are ignored for that channel.
+* The 1/135 and 6/246 switches control if the NUDGE and FREQ controls and the LOCK CV input are applied to just channel 1 (or 6) or to all odd (or even) channels.
 
-## Getting started: Frequency control
+# Getting started: Frequency controls
 
-## Getting started: Frequency controls
+* The NUDGE control and FREQ input applies an frequency offset to a channel. The maximum NUDGE is a little more than one semi-tone. 
+* This is applied dedending according to the LOCK state and the 1/135 and 6/246 switches.
 
-* The
-
-## Getting started: Frequency blocking
+# Getting started: Frequency blocking
 
 * Clicking on a LED in the outer ring activates frequency blocking for that note within the scale and will no longer be available for tuning
 * Blocked notes have a red LED border.
 * Up to 14 notes can be blocked
-
-
-
-## The Channel LED clusters
-
-Above the sliders, there is a single LED. When it is green, that channel is (probably) not clipping. When it is red that channel is (probably) clipping.
-
-Below the sliders there are the LEDs.
-
-* The bottom-left LED represents the current level of the channel as determined by the level controls described above. 
-* The bottom-right LED represents the output of the channel. As the colour gets whiter (desaturated) the closer the channel gets to clipping.
-
-The colour of the bottom LEDs matches the colour of the channel in the outer ring (filter tuning)
-
-
 
 
 
