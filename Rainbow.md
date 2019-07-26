@@ -43,6 +43,7 @@ SMR is a very tactile module, with combinations of button-pressed used to access
 * The LEVEL controls attenuates the input into the filter, There is are global and per-channel controls. 
 * An indicator is provided to show the current channel level.
 * CV inputs are provided which apply an offset to the global or per channel controls. The per-channel CV input is a polyphonic input
+* Sharp changes to the Level CV can be smoothed out the CV Slew control at the top right. In the MOR position, the amount of slew is taken from the MORPH control when this position is selected (as the original hardware). In the CON positions, the slew amount is controlled by the related control and can be changed continuously.
 
 Summary: The level applied to a channel = (Global Control + Global CV) * (Channel Control + Channel CV)
 
@@ -78,15 +79,26 @@ Reminder: The **Global/Channel Q SELECT** toggles between the global and per-cha
 * The ENVELOPE polyphonic output gives the overall frequency content/output level for that channel. 
 * The FAST/SLO/TRIGGER setting control the atttack/decay of envelop
 * The PRE/POST control adjusts whether the envelope is output before the LEVEL control is applied, or afterwards
+* The bottom right LED in the LED cluster shows the overall channel output level.
 
 ## The Level controls
 
-There are four level controls which are applied to an channel
+* There are four level controls which are applied to an channel
+** The global level control
+** The per-channel slider
+** Global CV applied to all channels.
+** Polyphonic channel N on the Level CV. This is applied to channel N.
+* The LED above the sliders will flicker or change to red if the channel outputting a signal outside normal eurorack (10V) standards. 
 
-* The global level control
-* The per-channel slider
-* Global CV applied to all channels.
-* Polyphonic channel N on the Level CV. This is applied to channel N.
+## Getting started: Channel selection and locking
+
+* The 1/135 and 6/246 switches control if
+
+## Getting started: Frequency control
+
+## Getting started: Frequency controls
+
+* The
 
 ## Getting started: Frequency blocking
 
