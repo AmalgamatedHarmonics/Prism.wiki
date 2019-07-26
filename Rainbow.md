@@ -22,7 +22,9 @@ A pair of input attenuators are provided to help manage levels within the module
 
 If the RIGHT output is not connected, the output of all channels is sent through the LEFT output.
 
-If both LEFT and RIGHT are connected, the ODD channels are sent through the LEFT output and the EVEN channels through the RIGHT(yes, the faceplate will probably be changed back to the SMR standard name for the outputs)
+If both LEFT and RIGHT are connected, the ODD channels are sent through the LEFT output and the EVEN channels through the RIGHT(yes, the faceplate will probably be changed back to the SMR standard name for the outputs).
+
+This module does not limit the output and can get quite loud, particularly if the dominant input frequency coincides with the filter tuning at high Q levels. A compressor such as the Bogaudio Pressor works very well to control this.
 
 ## The Level controls
 
