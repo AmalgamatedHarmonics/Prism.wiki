@@ -30,10 +30,10 @@ There are four level controls which are applied to an channel
 
 * The global level control
 * The per-channel slider
-* Polyphonic channel 1 on the Level CV. This is applied to all channels.
-* Polyphonic channel N+1 on the Level CV. This is applied to channel N.
+* Global CV applied to all channels.
+* Polyphonic channel N on the Level CV. This is applied to channel N.
 
-All these are multiplicative (not offsets), so 0V or 0 will mute that channel, or all channels if applied globally.
+The overall level for a control (Global Control + Global CV) * (Channel Control + Channel CV)
 
 ## The Q controls
 
@@ -42,14 +42,13 @@ There are two ways to control the Q value for each channel:
 * The global Q value
 * The per-channel Q value
 
-The global Q value is determined by the sum of the global Q control plus the value on polyphonic channel 1 on the Q CV
+The global Q value is determined by the sum of the Global Q control plus the Global Q CV
+
 The per-channel Q value is the sum of the per-channel Q control plus the value on polyphonic channel N on the Q CV
 
 Note: The **Channel Q Override** toggles between the global and per-channel Q value for a channel. When it is off, the global Q value is used for than channel. 
 
-Note 1: This is different from how the level are calculated!
-
-Note 2: This is somewhat similar to the Q-Lock feature of the original hardware, but with dedicated controls and an additional CV control per channel.
+This is somewhat similar to the Q-Lock feature of the original hardware, but with dedicated controls and an additional CV control per channel.
 
 ## The LED Ring
 
@@ -61,17 +60,13 @@ Clicking on a LED in the outer ring activates frequency blocking for that note w
 
 Above the sliders, there is a single LED. When it is green, that channel is (probably) not clipping. When it is red that channel is (probably) clipping.
 
-Below the sliders there are thee LEDs.
+Below the sliders there are the LEDs.
 
 * The top LED represents the V/OCT value compared to 0V/C4. Red is below C4, blue is above C4 and gets brighter the further away from middle-C. 
 * The bottom-left LED represents the current level of the channel as determined by the level controls described above. 
 * The bottom-right LED represents the output of the channel. As the colour gets whiter (desaturated) the closer the channel gets to clipping.
 
 The colour of the bottom LEDs matches the colour of the channel in the outer ring (filter tuning)
-
-## The Compressor
-
-There is a compressor in the original SMR codebase which is not hooked up to anything. It is hooked up in Rainbow in order to tackle the clipping beast; to be honest it currently does not have much of an effect. It will either be remove entirely or replaced with something which works. It might be some use to someone, YMMV.
 
 ## Filter types
 
