@@ -10,21 +10,74 @@ Rainbow follows the function of original module as closely as possible, so the o
 
 SMR is a very tactile module, with combinations of button-pressed used to access features or entering different modes. Where possible all features are accessible through dedicated controls.
 
-## Inputs
+# Getting started: Make some noise
 
-If no input is provided, the odd and even inputs are normalled to noise, the type of which is selectable from a switch (pink/brown/white).
+* Connect the ODD output to left channel in the Audio module.
+* Noise will be sent to all 6 channels. Each channel has a filter that is independently tuned. 
+* Use the Q control move between noise and a sine wave. Notice that the bottom left LED in the central LED cluster has a different colour, which matches a colour in the outer LED ring on the right.
+* Use the WHITE/PINK/BROWN switch to select different noise types.
 
-The EVEN input is normalled to the ODD input, so all channels in the filter bank can driven by just the ODD input.
+# Getting started: Notes, spreading and morphing
 
-A pair of input attenuators are provided to help manage levels within the module. Each input has a LED to indicate clipping.
+* The scale is displayed by the outer LED Ring where each channel is assign to a unique note from that scale. Use the ROT CW/CCW or TRIG CW/CCW to step the channels around the ring (through the scale), or the ROT CV.
+* Use the SPREAD control to spread the channels around the ring
+* Use the MORPH control to apply a slew to the movement of the channels around the ring. This can be useful to reduce popping when moving
 
-## Outputs
+# Getting started: Filter types
 
-If the RIGHT output is not connected, the output of all channels is sent through the LEFT output.
+* There are different filters available, the filter control in the centre bottom selects which filter to use.
+** MaxQ/One-Pass (1-P)
+** MaxQ/Two-Pass (2-P)
+** BpRe 
 
-If both LEFT and RIGHT are connected, the ODD channels are sent through the LEFT output and the EVEN channels through the RIGHT(yes, the faceplate will probably be changed back to the SMR standard name for the outputs).
+# Getting started: Triggers as inputs
 
-This module does not limit the output and can get quite loud, particularly if the dominant input frequency coincides with the filter tuning at high Q levels. A compressor such as the Bogaudio Pressor works very well to control this.
+* Connect the EVEN output to the right channel in the Audio module. The 'odd-numbered' channels will be sent to the left audio channel, and the 'even-numbered' channels to the right output. Use the channel sliders to check this.
+* Connect a trigger source to the ODD input. This will excite the filter
+* Connect a differently clocked trigger source to the EVEN input. Each side is independent
+* If the input is a gate, the filter will be excited at the start and end of the gate
+* Attenuators are provided for the inputs.
+
+# Getting started: Levels
+
+* The LEVEL controls attenuates the input into the filter, There is are global and per-channel controls. 
+* An indicator is provided to show the current channel level.
+* CV inputs are provided which apply an offset to the global or per channel controls. The per-channel CV input is a polyphonic input
+
+Summary: The level applied to a channel = (Global Control + Global CV) * (Channel Control + Channel CV)
+
+# Getting started: Scales
+
+* There are 11 scales available. Use the SCL CW/CCW control to select a different scale, or the SCALE CV input. The inner LED ring shows which note set each channel is using.
+* With the SCALE ROT switch selected, a channel moves into the 'next' scale when it passes last note in the scale (at the top), rather than wrapping around to the first note in the scale.
+
+# Getting started: Channel Q
+
+* Each channel can have an independently control Q setting.
+* Activate the Global/Channel button for the channel to control.
+* Set the corresponding Q level in the Channel Q control bank
+
+This is somewhat similar to the Q-Lock feature of the original hardware, but with dedicated controls and an additional CV control per channel.
+
+Reminder: The **Global/Channel Q SELECT** toggles between the global and per-channel Q value for a channel. When it is off, the global Q value is used for than channel. 
+
+# Getting started: Banks
+
+* There are 20 different Banks available, which are set of tunings. 
+* Use the control under the LED ring to select the tuning and the button to activate the tuning
+* The name of the bank will have an asterisk to the right to indicate that it is not yet active.
+
+# Getting started: V/OCT output
+
+* The V/OCT polyphonic output sends out the 1V/Octave tuning for that channel.
+* The top LED in the LED cluster represents the V/OCT value compared to 0V/C4. Red is below C4, blue is above C4 and gets brighter the further away from middle-C. 
+* The GLISS/STEP switch controls if a slew is applied to V/OCT output
+
+# Getting started: Envelope output
+
+* The ENVELOPE polyphonic output gives the overall frequency content/output level for that channel. 
+* The FAST/SLO/TRIGGER setting control the atttack/decay of envelop
+* The PRE/POST control adjusts whether the envelope is output before the LEVEL control is applied, or afterwards
 
 ## The Level controls
 
@@ -35,28 +88,13 @@ There are four level controls which are applied to an channel
 * Global CV applied to all channels.
 * Polyphonic channel N on the Level CV. This is applied to channel N.
 
-The overall level for a control (Global Control + Global CV) * (Channel Control + Channel CV)
+## Getting started: Frequency blocking
 
-## The Q controls
+* Clicking on a LED in the outer ring activates frequency blocking for that note within the scale and will no longer be available for tuning
+* Blocked notes have a red LED border.
+* Up to 14 notes can be blocked
 
-There are two ways to control the Q value for each channel:
 
-* The global Q value
-* The per-channel Q value
-
-The global Q value is determined by the sum of the Global Q control plus the Global Q CV
-
-The per-channel Q value is the sum of the per-channel Q control plus the value on polyphonic channel N on the Q CV
-
-Note: The **Channel Q Override** toggles between the global and per-channel Q value for a channel. When it is off, the global Q value is used for than channel. 
-
-This is somewhat similar to the Q-Lock feature of the original hardware, but with dedicated controls and an additional CV control per channel.
-
-## The LED Ring
-
-The outer LED ring is the filter tuning, the inner ring represents the scale which a filter is currently using.
-
-Clicking on a LED in the outer ring activates frequency blocking for that note within the scale, turning the LED border red.
 
 ## The Channel LED clusters
 
@@ -64,23 +102,11 @@ Above the sliders, there is a single LED. When it is green, that channel is (pro
 
 Below the sliders there are the LEDs.
 
-* The top LED represents the V/OCT value compared to 0V/C4. Red is below C4, blue is above C4 and gets brighter the further away from middle-C. 
 * The bottom-left LED represents the current level of the channel as determined by the level controls described above. 
 * The bottom-right LED represents the output of the channel. As the colour gets whiter (desaturated) the closer the channel gets to clipping.
 
 The colour of the bottom LEDs matches the colour of the channel in the outer ring (filter tuning)
 
-## Filter types
-
-As in the v5 firmware, there are several selectable filter types available
-
-* MaxQ/One-Pass (1-P)
-* MaxQ/Two-Pass (2-P)
-* BpRe 
-
-## Bank switching
-
-There are 20 user selectable tunings available. When changing the bank, the new bank is not active until the 'go' button to the right is pressed. The name of the bank will have an asterisk to the right to indicate that it is not yet active.
 
 
 
