@@ -26,9 +26,9 @@ SMR is a very tactile module, with combinations of button-pressed used to access
 # Getting started: Filter types
 
 * There are different filters available, the filter control in the centre bottom selects which filter to use.
-** MaxQ/One-Pass (1-P)
-** MaxQ/Two-Pass (2-P)
-** BpRe 
+* MaxQ/One-Pass (1-P)
+* MaxQ/Two-Pass (2-P)
+* BpRe 
 
 # Getting started: Triggers as inputs
 
