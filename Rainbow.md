@@ -14,7 +14,8 @@ SMR is a very tactile module, with combinations of button-pressed used to access
 
 * Connect the ODD output to left channel in the Audio module.
 * Noise will be sent to all 6 channels. Each channel has a filter that is independently tuned. 
-* Use the Q control move between noise and a sine wave. Notice that the bottom left LED in the central LED cluster has a different colour, which matches a colour in the outer LED ring on the right.
+* Use the Q control move between noise and a sine wave. 
+* The bottom left LED in the central LED cluster indicates the Q level, it increases in brightness  the Q level increase. The LED colour matches the colour in the outer LED ring on the right.
 * Use the WHITE/PINK/BROWN switch to select different noise types.
 
 # Getting started: Notes, spreading and morphing
