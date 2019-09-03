@@ -1,1 +1,1 @@
-[[files/PrismUM.pdf]]
+[[blob/master/files/PrismUM.pdf]]
